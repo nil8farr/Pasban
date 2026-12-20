@@ -1,0 +1,22 @@
+{
+  "name": "pasban",
+  "description": "پاسبان: اسکیل‌های یوایکس رایتینگ و سیستم محتوای فارسی برای ایجنت‌ها. Persian (Farsi) UX writing and content design skills: voice, components, errors, forms, notifications and SMS, pricing, AI copy, accessibility, localization, review, audit and a deterministic Persian copy linter.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Niloofar Haghighat (نیلوفر حقیقت)",
+    "url": "https://nil8farr.github.io/"
+  },
+  "homepage": "https://github.com/nil8farr/pasban",
+  "repository": "https://github.com/nil8farr/pasban",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": [
+    "persian",
+    "farsi",
+    "ux-writing",
+    "content-design",
+    "microcopy",
+    "rtl",
+    "localization",
+    "design-system"
+  ]
+}

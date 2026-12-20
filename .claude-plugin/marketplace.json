@@ -1,0 +1,14 @@
+{
+  "name": "pasban",
+  "description": "پاسبان: اسکیل‌های یوایکس رایتینگ فارسی، از نیلوفر حقیقت.",
+  "owner": {
+    "name": "Niloofar Haghighat (نیلوفر حقیقت)"
+  },
+  "plugins": [
+    {
+      "name": "pasban",
+      "source": "./",
+      "description": "Persian (Farsi) UX writing and content design skills with a deterministic Persian copy linter."
+    }
+  ]
+}

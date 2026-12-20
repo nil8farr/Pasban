@@ -1,0 +1,28 @@
+{
+  "auth": {
+    "title": "ورود به حساب:",
+    "phone_label": "شماره همراه خود را وارد نمایید",
+    "send_code_button": "ارسال کد.",
+    "otp_error": "کد وارد شده نامعتبر است!",
+    "login_link": "لاگین با رمز عبور"
+  },
+  "profile": {
+    "title": "اکانت من",
+    "save_button": "ذخیره کنید",
+    "save_success": "اطلاعات شما با موفقیت ذخیره گردید.",
+    "delete_dialog_title": "آیا مطمئنید که می‌خواهید حساب خود را حذف کنید؟",
+    "delete_cancel_button": "شاید بعدا"
+  },
+  "checkout": {
+    "shipping": "هزینهٔ ارسال: 25 هزار تومان",
+    "discount_badge": "30% تخفیف",
+    "pay_error": "خطایی رخ داده است. لطفا دوباره تلاش کنید",
+    "delivery": "تحویل سوم مهر، ساعت 9 - 18",
+    "sms_reminder": "کاربر گرامی ، لطفا هر چه سریعتر نسبت به پرداخت قسط اقدام نمایید . با تشکر"
+  },
+  "home": {
+    "login_button": "ورود",
+    "search_placeholder": "جستجو",
+    "notifications_title": "نوتیفیکیشن ها"
+  }
+}

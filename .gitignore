@@ -1,0 +1,6 @@
+evals/outputs/
+/STATUS.md
+Audit/
+__pycache__/
+*.pyc
+.DS_Store

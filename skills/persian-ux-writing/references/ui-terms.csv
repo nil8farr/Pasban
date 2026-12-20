@@ -1,0 +1,67 @@
+english,persian,note
+Login / Sign in,ورود,نه «لاگین».
+Sign up / Register,ثبت‌نام,با نیم‌فاصله.
+Log out / Sign out,خروج,
+Account / Profile,حساب کاربری,اگر پروفایل بخشی جدا از حساب است، می‌توان «[نام برند] من» را به کار برد.
+Settings,تنظیمات,
+Submit,ثبت یا ارسال,«ثبت» برای فرمی که ذخیره می‌شود؛ «ارسال» برای پیام و درخواست.
+Save,ذخیره,وقتی بعداً می‌توان ویرایش کرد؛ وگرنه «ثبت».
+Cancel,انصراف یا لغو,«انصراف» برای خروج از فرایند؛ «لغو» همراه مفعول (لغو سفارش).
+Delete / Remove,حذف,در دکمهٔ مخرب با مفعول: «حذف آدرس».
+Edit,ویرایش,
+Continue / Next,ادامه,
+Back,بازگشت,
+Close,بستن,
+OK / Got it,متوجه شدم,«تأیید» فقط وقتی عنوان کاملاً روشن است.
+Confirm,تأیید,
+Retry / Try again,تلاش دوباره,نه «تلاش مجدد».
+Search,جست‌وجو,
+Filter,فیلتر,
+Sort,مرتب‌سازی,
+Apply,اعمال,
+Add,اضافه کردن,نه «افزودن».
+Copy,کپی کردن,
+Share,اشتراک‌گذاری,
+Download,دانلود,
+Upload,آپلود,واژهٔ آشنای کاربر؛ تصمیم برندی.
+Update (app),به‌روزرسانی,
+Install,نصب,
+Enable / Turn on,فعال کردن,
+Disable / Turn off,غیرفعال کردن,
+Notifications,اعلان‌ها,
+Help,راهنما,
+Support,پشتیبانی,
+Contact support,تماس با پشتیبانی,
+FAQ,پرسش‌های پرتکرار,
+Learn more,بیشتر بدانید,فقط برای مقاله و صفحهٔ آموزشی؛ وگرنه مقصد را بگویید.
+See all,دیدن همه,
+Terms and conditions,قوانین و شرایط,
+Privacy policy,حریم خصوصی,
+Password,رمز عبور,
+Forgot password,فراموشی رمز عبور,
+Verification code / OTP,کد تأیید,نوع پیامکش «کد یکبارمصرف» است.
+Phone number,شمارهٔ موبایل,
+Email address,آدرس ایمیل,
+Address,آدرس,نه «نشانی».
+Cart,سبد خرید,
+Checkout,پرداخت,
+Order,سفارش,
+Wallet,کیف پول,
+Balance,موجودی,پول خود کاربر.
+Credit,اعتبار,سقف یا پول قرض‌داده‌شده یا هدیه.
+Top up,افزایش موجودی,
+Withdraw,برداشت,
+Deposit,واریز,
+Transaction,تراکنش,
+Receipt,رسید,
+Refund,بازگشت وجه,
+Discount code / Promo code,کد تخفیف,
+Free trial,دورهٔ آزمایشی رایگان,
+Upgrade,ارتقا,
+Subscription,اشتراک,
+Unsubscribe,لغو اشتراک,
+Loading,درحال‌بارگذاری…,
+Empty state,صفحهٔ خالی,اصطلاح طراحی؛ در رابط نمی‌آید.
+Snackbar / Toast,اسنک‌بار یا توست,اصطلاح طراحی.
+Tooltip,تولتیپ,اصطلاح طراحی.
+Badge,نشان,اصطلاح طراحی.
