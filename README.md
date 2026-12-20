@@ -35,11 +35,15 @@ npx skills@latest add nil8farr/pasban
 
 ## اسکیل‌ها
 
+<div dir="rtl">
+
 | گروه | اسکیل‌ها |
 |---|---|
 | پایه | `persian-ux-writing`: نوشتن، بازنویسی و بازبینی هر متن رابط |
 | موقعیت‌ها (خودکار) | `error-message`، `forms-and-flows`، `empty-states-and-onboarding`، `notifications-and-sms`، `pricing-and-money`، `ai-ux-copy`، `accessible-copy`، `name-and-structure`، `localize-fa`، `ux-vocabulary` |
 | دستورها | `/voice-interview` تعریف صدا، `/review-copy` بازبینی با حکم، `/break-copy` تست بدترین حالت، `/audit-strings` آدیت کل محصول، `/learn-copy` تبدیل اصلاح‌ها به قاعده، `/ask-pasban` انتخاب اسکیل |
+
+</div>
 
 ## غلط‌یاب
 
