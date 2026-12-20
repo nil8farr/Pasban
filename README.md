@@ -53,7 +53,7 @@ npx skills@latest add nil8farr/pasban
 cd skills/persian-ux-writing/scripts
 python3 pasban.py lint locales/fa.json src/
 python3 pasban.py fix locales/fa.json --out locales/fa.fixed.json
-python3 pasban.py count --channel sms --text "کد تأیید: ۴۸۲۱۹۰"
+python3 pasban.py count --channel sms --text "$(cat sms.txt)"
 python3 pasban.py rules
 ```
 
