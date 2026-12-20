@@ -47,7 +47,7 @@ npx skills@latest add nil8farr/pasban
 
 ## غلط‌یاب
 
-`pasban.py` با پایتون ۳.۹ به بالا، بدون وابستگی و بدون اینترنت کار می‌کند:
+غلط‌یاب پاسبان (`pasban.py`) با پایتون ۳.۹ به بالا، بدون وابستگی و بدون اینترنت کار می‌کند:
 
 ```bash
 cd skills/persian-ux-writing/scripts
